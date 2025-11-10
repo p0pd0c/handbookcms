@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 font-military;
+  }
+}
+
+@layer components {
+  .page-tan-texture {
+    background: linear-gradient(135deg, #c9b896 0%, #baa888 25%, #c9b896 50%, #baa888 75%, #c9b896 100%);
+    background-size: 200% 200%;
+  }
+
+  .binding-hole {
+    @apply w-5 h-5 bg-ranger-dark-600 rounded-full shadow-hole;
+  }
+
+  .page-container {
+    @apply w-full max-w-[500px] h-[700px] page-tan-texture rounded-lg shadow-page relative;
+  }
+
+  /* Ranger Handbook Typography */
+  .ranger-title {
+    @apply bg-gradient-to-b from-ranger-dark-400 to-ranger-dark-500 text-ranger-gold-200 py-2 px-4 text-sm tracking-widest font-bold border-2 border-ranger-dark-600;
+  }
+
+  .ranger-subtitle {
+    @apply bg-ranger-dark-500 text-ranger-gold-100 py-1 px-3 text-xs tracking-wide;
+  }
+
+  .ranger-section-title {
+    @apply bg-ranger-dark-400 text-ranger-gold-200 py-2 px-4 text-sm font-bold tracking-wide;
+  }
+
+  .ranger-subsection-title {
+    @apply bg-ranger-tan-400 text-ranger-dark-500 py-1.5 px-3 text-xs font-semibold tracking-wide;
+  }
+
+  /* Content Boxes */
+  .ranger-content-box {
+    @apply bg-black bg-opacity-5 border border-black border-opacity-20 rounded p-3;
+  }
+
+  /* Step Indicators */
+  .step-indicator {
+    @apply w-7 h-7 rounded-full bg-ranger-dark-500 text-ranger-gold-200 flex items-center justify-center text-xs font-bold flex-shrink-0 border border-ranger-dark-600;
+  }
+
+  .step-indicator-sm {
+    @apply w-6 h-6 rounded-full bg-ranger-dark-500 text-ranger-gold-200 flex items-center justify-center text-[10px] font-bold flex-shrink-0 border border-ranger-dark-600;
+  }
+
+  /* Table Styles */
+  .ranger-table {
+    @apply w-full text-xs;
+  }
+
+  .ranger-table thead tr {
+    @apply bg-ranger-dark-500 text-ranger-gold-200;
+  }
+
+  .ranger-table thead th {
+    @apply py-2 px-3 text-left font-bold tracking-wide;
+  }
+
+  .ranger-table tbody tr:nth-child(odd) {
+    @apply bg-black bg-opacity-5;
+  }
+
+  .ranger-table tbody tr:nth-child(even) {
+    @apply bg-black bg-opacity-10;
+  }
+
+  .ranger-table tbody td {
+    @apply py-2 px-3 border-b border-black border-opacity-10;
+  }
+
+  /* TOC Styles */
+  .toc-item {
+    @apply flex justify-between items-center py-1.5 px-2 border-b border-ranger-dark-400 hover:bg-black hover:bg-opacity-5 cursor-pointer transition-colors;
+  }
+
+  .toc-item:hover {
+    @apply bg-ranger-tan-400;
+  }
+
+  /* Badge Styles */
+  .ranger-badge {
+    @apply inline-block bg-ranger-dark-500 text-ranger-gold-200 py-1 px-3 rounded-full text-xs font-bold tracking-wider border border-ranger-dark-600;
+  }
+
+  /* Full-width dark headers */
+  .ranger-header-full {
+    @apply w-full bg-ranger-dark-500 text-ranger-gold-200 py-2 px-4 text-sm font-bold tracking-widest;
+  }
+
+  /* List styles */
+  .ranger-list-item {
+    @apply flex items-start gap-2 mb-2;
+  }
+
+  .ranger-bullet {
+    @apply w-1.5 h-1.5 rounded-full bg-ranger-dark-500 mt-1.5 flex-shrink-0;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
